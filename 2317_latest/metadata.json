@@ -4,28 +4,28 @@
   "source": "FinMind TaiwanStockPrice",
   "data_source": "FinMind TaiwanStockPrice / Python matplotlib",
   "industry_category": "其他電子業",
-  "data_period": "2025-12-31 to 2026-12-31",
+  "data_period": "2026-01-02 to 2026-12-31",
   "data_date": "2026-12-31",
-  "ohlcv_start": "2025-12-31",
+  "ohlcv_start": "2026-01-02",
   "ohlcv_end": "2026-12-31",
   "last_daily_k_date": "2026-12-31",
-  "valid_trading_days": 242,
+  "valid_trading_days": 241,
   "ohlcv_python_status": "OK: OHLCV loaded into pandas DataFrame and PNG charts generated",
   "chart_display_period": "1y daily / weekly / monthly resampled from same OHLCV period",
-  "institutional_period": "2025-12-31 to 2026-12-31 (OK; investors=外資, 外資自營商, 投信, 自營商自行, 自營商避險)",
+  "institutional_period": "2026-01-02 to 2026-12-31 (OK; investors=外資, 外資自營商, 投信, 自營商自行, 自營商避險)",
   "institutional_latest_period": "2026-12-31",
   "government_bank_period": "2026-12-17 to 2026-12-31 (OK；最近 10 個交易日；原始單位張，已轉換為股；外資/投信交叉驗證通過 10/10)",
   "government_bank_latest_period": "2026-12-31",
-  "margin_period": "2025-12-31 to 2026-12-31 (OK; fields=MarginPurchaseTodayBalance, ShortSaleTodayBalance; 融資餘額校驗OK; 融券餘額校驗OK)",
+  "margin_period": "2026-01-02 to 2026-12-31 (OK; fields=MarginPurchaseTodayBalance, ShortSaleTodayBalance; 融資餘額校驗OK; 融券餘額校驗OK)",
   "margin_latest_period": "2026-12-31",
-  "warrant_period": "TWSE report_date=1151230 (OK; call=689, put=37, with_exercise_price=726)",
-  "warrant_latest_period": "TWSE report_date=1151230",
-  "fundamental_period": "revenue 2024-07-01 to 2026-12-01; PER/PBR 2025-12-31 to 2026-12-31; EPS 2021-12-31 to 2026-09-30; profitability 2021-12-31 to 2026-09-30; quarterly_detail 2021-12-31 to 2026-09-30 (OK revenue_rows=30; per_rows=242; eps_rows=20; profitability_rows=20; quarterly_detail_rows=20)",
+  "warrant_period": "TWSE report_date=1151231 (OK; call=692, put=37, with_exercise_price=729)",
+  "warrant_latest_period": "TWSE report_date=1151231",
+  "fundamental_period": "revenue 2024-07-01 to 2026-12-01; PER/PBR 2026-01-02 to 2026-12-31; EPS 2022-03-31 to 2026-09-30; profitability 2022-03-31 to 2026-09-30; quarterly_detail 2022-03-31 to 2026-09-30 (OK revenue_rows=30; per_rows=241; eps_rows=19; profitability_rows=19; quarterly_detail_rows=19)",
   "revenue_latest_period": "2026-11",
   "quarterly_latest_period": "2026-09-30",
   "major_holder_period": "not available; no complete natural person major-holder list claimed",
-  "tdcc_period": "20261224 (OK; rows=17)",
-  "tdcc_latest_period": "20261224",
+  "tdcc_period": "20261231 (OK; rows=17)",
+  "tdcc_latest_period": "20261231",
   "etf_latest_period": "2026-12-31",
   "etf_holding_change_period": "2026-12-31 (OK; holders=50, active_candidates=16; changes=0)",
   "peer_source_and_list": "peer_themes.json theme rules + FinMind TaiwanStockInfo + TaiwanStockPrice OHLCV; compared=鴻海(2317), 廣達(2382), 緯創(3231), 緯穎(6669), 英業達(2356); failures=none",
@@ -84,8 +84,8 @@
       "valuation_logic": "以 AI 伺服器占比、毛利率、訂單能見度與 EPS 成長評估。",
       "risks": "代工毛利率較低、大客戶訂單變動、匯率與供應鏈成本",
       "stock_price_watch": "AI 伺服器出貨、雲端資本支出、產品單價提升；同時看毛利率、營益率與月營收是否同步改善",
-      "comparability": "高：AI 伺服器 ODM/EMS 同族群；公司實際產品比重需以法說、年報或公告確認；佐證關鍵字：伺服器",
-      "evidence_keywords": "伺服器",
+      "comparability": "高：AI 伺服器 ODM/EMS 同族群；公司實際產品比重需以法說、年報或公告確認；佐證關鍵字：AI伺服器、伺服器",
+      "evidence_keywords": "AI伺服器、伺服器",
       "evidence_sources": "TWSE 公司基本資料 / 官網：https://www.honhai.com/zh-tw、官網延伸頁：https://www.honhai.com/zh-tw/products-and-services"
     },
     {
@@ -337,14 +337,14 @@
     "主要風險要和同族群分開看：代工毛利率較低、大客戶訂單變動、匯率與供應鏈成本。"
   ],
   "etf_display_status": "持有快照 2026-12-31，未命中最新異動",
-  "tdcc_display_status": "20261224；大額 69.42% / 小額 12.98%",
-  "warrant_display_status": "726 檔，認購 689 / 認售 37",
+  "tdcc_display_status": "20261231；大額 69.54% / 小額 12.92%",
+  "warrant_display_status": "729 檔，認購 692 / 認售 37",
   "fundamental_display_status": "月營收、估值與正式 EPS 已取得",
   "fundamental_profitability_summary": "2026Q3 毛利率 6.02%（年變化 -0.33 個百分點）、營業利益率 3.83%（年變化 +0.40 個百分點）",
   "fundamental_quarterly_summary": "2026Q3 營業費用率 2.19%（年變化 -0.73 個百分點）、稅後淨利率 3.01%（年變化 -0.19 個百分點）、ROE 1.47%（年變化 +0.12 個百分點）",
   "fundamental_net_income_eps_summary": "2026Q3 稅後純益 909.01 億元（YoY +37.66%）；2026Q3 EPS 5.51 元（YoY +32.77%），近四季 EPS 16.57 元",
   "revenue_trend_summary": "2026-11 月營收 12,607.97 億元；MoM -3.41%；YoY 49.33%；近 3 個月累計 YoY 44.54%；近 12 個月滾動營收 YoY 40.64%；連續 18 個月年增為正",
-  "fundamental_price_estimate_summary": "悲觀 213 元 / 中性 327 元 / 樂觀 415 元；產業模型：AI伺服器營收動能（PER 下限 10.0x / 上限 45.0x）；加權框架：成長電子；近四季 EPS 16.57；預測 EPS 估 25.70（成長假設 +19.7%）；估值 PER 12.8x / 15.3x / 19.7x；估值信心 95/100；稅後純益因子：YoY +37.7% / 最新季 909.01 億元，已納入預測 EPS 與 PER 品質調整；月營收推下一季 EPS 8.21（年化 32.86；季節性係數 1.16 / 歷史營收轉EPS效率 / 近3月營收YoY +44.5% / 最新月營收YoY +49.3% / 近12月營收YoY +40.6% / 毛利率年變化 -0.3ppt）；風險折價：營業利益率偏低（-4%）；催化溢價：月營收年增雙位數、近四季 EPS 明顯成長、稅後純益年增（+9%）；目前 PER 13.6x 納入中性估值權重；歷史 PER 分位 Q25/Q50/Q75=15.7x/16.5x/17.2x；目前 PER 位於近一年 10% 分位；市場情境 20x/25x/30x=331/414/497 元；模型推估：EPS/PER 394 元（預測 EPS 25.70 × 中性 PER 15.3x）、稅後純益/EPS 330 元（稅後純益YoY +37.7% / 最新季 909.01億元 × 中性 PER 15.3x）、月營收推估EPS 504 元（下一季EPS估 8.21 ×4 × PER 15.3x / 信心高）、PBR/ROE 140 元（ROE 對應合理 PBR）、技術型態 234 元（上升通道 接近壓力，突破後上看 / 量能待確認 / 有效性高78）、法人籌碼成本 227 元（外資 / 投信近20與60日加碼成本）、同族群動能 230 元（同族群中位報酬 +0.0% / 本股 -2.6%）、事件影響 224 元（未來45天 台指期結算、月底作帳；科技出口型加權 -0.3% / 當日震盪 2.9%）、歷史相似 226 元（相似樣本33筆 / 5日勝率52% / 20日勝率52% / 5日中位+0.6% / 20日中位+0.5% / 5/20日同向 / 可信49）、殖利率 249 元（現殖利率 3.19% / 中位 2.88%）；有效模型權重：EPS/PER 23%、稅後純益/EPS 4%、月營收推估EPS 25%、PBR/ROE 3%、技術型態 8%、法人籌碼成本 11%、同族群動能 12%、事件影響 1%、歷史相似 10%、殖利率 2%；多模型加權參考 327 元；歷史 PBR 分位 Q25/Q50/Q75=1.74x/1.85x/1.95x；ROE/PB 交叉參考 140 元；技術型態目標 234 元（15日上升通道 / 型態分 5.5 / 目標可信高78）；法人籌碼成本 外資 228 元 / 投信 226 元；同族群相對動能參考 230 元（同族群中位報酬 +0.0% / 本股 -2.6%）；殖利率模型 249 元（現殖利率 3.19% / 中位 2.88%）；現價 224.50 元，較中性估值 -31.3%；現價低於中性估值，具估值修復空間；合理偏低區：若技術面轉強，具估值修復條件",
+  "fundamental_price_estimate_summary": "悲觀 213 元 / 中性 326 元 / 樂觀 415 元；產業模型：AI伺服器營收動能（PER 下限 10.0x / 上限 45.0x）；加權框架：成長電子；近四季 EPS 16.57；預測 EPS 估 25.70（成長假設 +19.7%）；估值 PER 12.8x / 15.3x / 19.7x；估值信心 95/100；稅後純益因子：YoY +37.7% / 最新季 909.01 億元，已納入預測 EPS 與 PER 品質調整；月營收推下一季 EPS 8.21（年化 32.86；季節性係數 1.16 / 歷史營收轉EPS效率 / 近3月營收YoY +44.5% / 最新月營收YoY +49.3% / 近12月營收YoY +40.6% / 毛利率年變化 -0.3ppt）；風險折價：營業利益率偏低（-4%）；催化溢價：月營收年增雙位數、近四季 EPS 明顯成長、稅後純益年增（+9%）；目前 PER 13.6x 納入中性估值權重；歷史 PER 分位 Q25/Q50/Q75=15.6x/16.5x/17.2x；目前 PER 位於近一年 10% 分位；市場情境 20x/25x/30x=331/414/497 元；模型推估：EPS/PER 394 元（預測 EPS 25.70 × 中性 PER 15.3x）、稅後純益/EPS 330 元（稅後純益YoY +37.7% / 最新季 909.01億元 × 中性 PER 15.3x）、月營收推估EPS 504 元（下一季EPS估 8.21 ×4 × PER 15.3x / 信心高）、PBR/ROE 140 元（ROE 對應合理 PBR）、技術型態 234 元（上升通道 接近壓力，突破後上看 / 量能待確認 / 有效性高78）、法人籌碼成本 227 元（外資 / 投信近20與60日加碼成本）、同族群動能 225 元（同族群中位報酬 -2.9% / 本股 -3.2%）、事件影響 223 元（未來45天 台指期結算、月底作帳；科技出口型加權 -0.7% / 當日震盪 2.9%）、歷史相似 226 元（相似樣本33筆 / 5日勝率52% / 20日勝率52% / 5日中位+0.6% / 20日中位+0.5% / 5/20日同向 / 可信49）、殖利率 249 元（現殖利率 3.19% / 中位 2.88%）；有效模型權重：EPS/PER 23%、稅後純益/EPS 4%、月營收推估EPS 25%、PBR/ROE 3%、技術型態 8%、法人籌碼成本 11%、同族群動能 12%、事件影響 1%、歷史相似 10%、殖利率 2%；多模型加權參考 326 元；歷史 PBR 分位 Q25/Q50/Q75=1.74x/1.85x/1.95x；ROE/PB 交叉參考 140 元；技術型態目標 234 元（15日上升通道 / 型態分 5.5 / 目標可信高78）；法人籌碼成本 外資 228 元 / 投信 226 元；同族群相對動能參考 225 元（同族群中位報酬 -2.9% / 本股 -3.2%）；殖利率模型 249 元（現殖利率 3.19% / 中位 2.88%）；現價 224.50 元，較中性估值 -31.2%；現價低於中性估值，具估值修復空間；合理偏低區：若技術面轉強，具估值修復條件",
   "fundamental_support_summary": "是否支持股價：支持度偏強。理由：近 3 個月營收動能改善、最新月營收年增雙位數、PER 位階相對不高、正式 EPS 年增、稅後純益年增、營業費用率較去年同期下降。",
   "prediction_backtest_dashboard": {
     "forecast_contract_version": "forecast-horizons-v1",
@@ -367,17 +367,17 @@
     "rows": []
   },
   "peer_strength_ranking": {
-    "summary": "鴻海(2317) 族群強弱排名第 3/5，期間報酬 -2.6%，相對中位數 +0.0%，屬於中段股（2025-12-31 至 2026-12-31，價格報酬、未含息）",
+    "summary": "鴻海(2317) 族群強弱排名第 3/5，期間報酬 -3.2%，相對中位數 +0.0%，屬於中段股（2026-01-02 至 2026-12-31，價格報酬、未含息）",
     "rows": [
       {
         "rank": 1,
         "label": "廣達(2382)",
         "stock_id": "2382",
-        "return_pct": 4.22794117647058,
-        "relative_to_median": 6.830978052826325,
+        "return_pct": 2.346570397111904,
+        "relative_to_median": 5.579329017801555,
         "product_overlap_score": 1.0,
         "correlation": null,
-        "strength_score": 92.18591297690443,
+        "strength_score": 91.78538528569649,
         "position": "領先",
         "is_target": false
       },
@@ -385,11 +385,11 @@
         "rank": 2,
         "label": "緯創(3231)",
         "stock_id": "3231",
-        "return_pct": 0.0,
-        "relative_to_median": 2.6030368763557448,
+        "return_pct": -2.9032258064516157,
+        "relative_to_median": 0.3295328142380356,
         "product_overlap_score": 1.0,
         "correlation": null,
-        "strength_score": 73.83297180043385,
+        "strength_score": 73.10545050055617,
         "position": "中段",
         "is_target": false
       },
@@ -397,7 +397,7 @@
         "rank": 3,
         "label": "鴻海(2317)",
         "stock_id": "2317",
-        "return_pct": -2.6030368763557448,
+        "return_pct": -3.2327586206896513,
         "relative_to_median": 0.0,
         "product_overlap_score": 1.0,
         "correlation": null,
@@ -409,11 +409,11 @@
         "rank": 4,
         "label": "英業達(2356)",
         "stock_id": "2356",
-        "return_pct": -5.244755244755254,
-        "relative_to_median": -2.641718368399509,
+        "return_pct": -8.754208754208747,
+        "relative_to_median": -5.521450133519096,
         "product_overlap_score": 0.4699999999999999,
         "correlation": null,
-        "strength_score": 34.97465012211216,
+        "strength_score": 34.05313595727389,
         "position": "落後",
         "is_target": false
       },
@@ -421,8 +421,8 @@
         "rank": 5,
         "label": "緯穎(6669)",
         "stock_id": "6669",
-        "return_pct": -64.77146042363434,
-        "relative_to_median": -62.16842354727859,
+        "return_pct": -64.73214285714286,
+        "relative_to_median": -61.49938423645321,
         "product_overlap_score": 1.0,
         "correlation": null,
         "strength_score": 14.0,
@@ -586,7 +586,7 @@
       },
       {
         "factor": "估值/技術上緣",
-        "value": "327.0 / 415.0 / 234.5",
+        "value": "326.0 / 415.0 / 234.5",
         "effect": "避免單一模型喊價"
       },
       {
@@ -625,7 +625,7 @@
       "display_probability": "中"
     },
     "signals": {
-      "neutral_gap_pct": 45.66,
+      "neutral_gap_pct": 45.21,
       "technical_score": 65.2,
       "atr_pct": 2.69,
       "backtest_direction_hit_rate": 50.0,
@@ -650,7 +650,7 @@
     "training_calibration": {
       "sample_count": 6,
       "raw_matched_sample_count": 100,
-      "effective_sample_count": 6.0,
+      "effective_sample_count": 4.9,
       "stock_count": 1,
       "ready": false,
       "regime_tags": [
@@ -659,22 +659,22 @@
         "low_volume",
         "normal_volatility"
       ],
-      "positive_rate": 16.7,
-      "negative_rate": 33.3,
-      "neutral_rate": 50.0,
-      "median_return5": -1.09,
-      "q25_return5": -2.27,
-      "q75_return5": -0.2,
-      "median_return20": -0.21,
-      "q25_return20": -3.07,
-      "q75_return20": 3.28,
-      "summary": "獨立樣本 6 筆 / 有效 6 / 1 檔；5日正向 17% / 負向 33% / 盤整 50%"
+      "positive_rate": 66.7,
+      "negative_rate": 0.0,
+      "neutral_rate": 33.3,
+      "median_return5": 2.29,
+      "q25_return5": 0.22,
+      "q75_return5": 3.49,
+      "median_return20": 1.48,
+      "q25_return20": -4.24,
+      "q75_return20": 3.12,
+      "summary": "獨立樣本 6 筆 / 有效 5 / 1 檔；5日正向 67% / 負向 0% / 盤整 33%"
     },
     "invalidation": "突破 225.40 或跌破 223.85 才脫離區間"
   },
   "bidirectional_price_forecast_summary": "雙向預測：區間，基準情境為盤整震盪（探索性情境）；上行 236.6（中）/ 下行 214.6（中）/ 區間 214.6-236.6（中）。",
   "event_calendar_backtest": {
-    "summary": "市場事件樣本中性；未來45天事件 2 筆，20日影響分數 -0.5",
+    "summary": "市場事件樣本中性；未來45天事件 2 筆，20日影響分數 -0.9",
     "rows": [
       {
         "event_type": "月底作帳",
@@ -684,13 +684,13 @@
         "avg_0d": 1.125120967563989,
         "win_0d": 41.66666666666667,
         "avg_range_0d": 3.157539305169905,
-        "avg_5d": -0.7421607422550742,
+        "avg_5d": -0.7877419375576398,
         "win_5d": 35.714285714285715,
-        "avg_20d": -0.589884890552656,
+        "avg_20d": -1.0478005910538155,
         "win_20d": 35.714285714285715,
-        "avg_60d": -0.7784247992175115,
+        "avg_60d": -0.8647953205728856,
         "win_60d": 41.66666666666667,
-        "direction": "中性"
+        "direction": "略偏空"
       },
       {
         "event_type": "季底作帳",
@@ -700,11 +700,11 @@
         "avg_0d": -0.39230375945621393,
         "win_0d": 50.0,
         "avg_range_0d": 1.830221966363874,
-        "avg_5d": 0.2134862753259521,
+        "avg_5d": 0.1603082141396255,
         "win_5d": 50.0,
-        "avg_20d": 2.117553412632266,
+        "avg_20d": 1.5833184287142466,
         "win_20d": 25.0,
-        "avg_60d": 2.820068087526784,
+        "avg_60d": 2.73369756617141,
         "win_60d": 50.0,
         "direction": "略偏多"
       },
@@ -716,11 +716,11 @@
         "avg_0d": 0.5084123757904245,
         "win_0d": 25.0,
         "avg_range_0d": 2.1784548758382463,
-        "avg_5d": -2.025385367633514,
+        "avg_5d": -2.0679278165825754,
         "win_5d": 20.0,
-        "avg_20d": -1.8646397457760724,
+        "avg_20d": -2.3988747296940915,
         "win_20d": 25.0,
-        "avg_60d": 0.34668260558331854,
+        "avg_60d": 0.2603120842279445,
         "win_60d": 25.0,
         "direction": "略偏空"
       },
@@ -732,13 +732,13 @@
         "avg_0d": 0.3843520386037395,
         "win_0d": 58.333333333333336,
         "avg_range_0d": 2.6208669211360527,
-        "avg_5d": 0.8362266801717759,
+        "avg_5d": 0.7936842312227147,
         "win_5d": 53.333333333333336,
-        "avg_20d": -0.5716849445779385,
+        "avg_20d": -1.0296006450790978,
         "win_20d": 35.714285714285715,
-        "avg_60d": -0.7416551292392194,
+        "avg_60d": -0.8280256505945932,
         "win_60d": 50.0,
-        "direction": "中性"
+        "direction": "略偏空"
       },
       {
         "event_type": "CPI",
@@ -796,11 +796,11 @@
         "avg_0d": 2.733837202945145,
         "win_0d": 50.0,
         "avg_range_0d": 4.277996470716477,
-        "avg_5d": -3.4899370063065427,
+        "avg_5d": -3.5324794552556043,
         "win_5d": 20.0,
-        "avg_20d": -7.0189900384995525,
+        "avg_20d": -7.446378025633969,
         "win_20d": 40.0,
-        "avg_60d": -7.026804533647999,
+        "avg_60d": -7.1131750550033725,
         "win_60d": 25.0,
         "direction": "偏空"
       }
@@ -816,10 +816,10 @@
         "backtest_count": 15,
         "expected_0d": 0.3843520386037395,
         "expected_day_range": 2.6208669211360527,
-        "expected_5d": 0.8362266801717759,
-        "expected_20d": -0.5716849445779385,
+        "expected_5d": 0.7936842312227147,
+        "expected_20d": -1.0296006450790978,
         "win_20d": 35.714285714285715,
-        "direction": "中性"
+        "direction": "略偏空"
       },
       {
         "date": "2027-01-29",
@@ -831,10 +831,10 @@
         "backtest_count": 15,
         "expected_0d": 1.125120967563989,
         "expected_day_range": 3.157539305169905,
-        "expected_5d": -0.7421607422550742,
-        "expected_20d": -0.589884890552656,
+        "expected_5d": -0.7877419375576398,
+        "expected_20d": -1.0478005910538155,
         "win_20d": 35.714285714285715,
-        "direction": "中性"
+        "direction": "略偏空"
       }
     ]
   },
@@ -925,11 +925,11 @@
       "sample_count": 100,
       "industry_sample_count": 0,
       "score_adjust": -4.0,
-      "reason": "訓練樣本降低技術權重（高分勝率42%）"
+      "reason": "訓練樣本降低技術權重（高分勝率43%）"
     },
     "summary": "技術可行性中（65）；震盪，型態可信66，量比0.60，ATR 2.7%"
   },
-  "news_display_status": "新聞面偏利多（利多 6 / 利空 0 / 中性 2；高可信 1 則）",
+  "news_display_status": "新聞面偏利多（利多 7 / 利空 0 / 中性 1；高可信 0 則）",
   "disclosure_display_status": "近 120 天公告/法說追蹤 4 則（法說會 2 / 公告 2）",
   "summary_one_line": "中性偏弱，區間震盪；站穩 MA10 223.85 並突破 225.40 才有續攻機會，跌破 223.85 轉防守。",
   "summary_overall": "中性偏弱；收盤跌破 MA5, MA5 高於 MA10, MA10 上方且投信 5/10 日偏買",
@@ -989,192 +989,192 @@
   "summary_atr": "ATR14 6.04，常態區間 218.46～230.54",
   "summary_key_watch": "價跌量縮；明日觀察 MA5 225.40 / MA10 223.85",
   "summary_risk": "跌破 MA10 223.85 且放量，短線轉弱；跌破 MA20 219.10 則整理擴大；跌破第一支撐 223.85，提高防守權重；MA120長線參考 MA120 239.91（反壓）",
-  "summary_warrant": "認購成交占 96.08%，近價外認購 67 檔，前五大成交占 20.57%",
+  "summary_warrant": "認購成交占 95.23%，近價外認購 67 檔，前五大成交占 25.24%",
   "summary_warrant_signal": "中性偏投機",
   "summary_warrant_plain": "權證人氣偏多但偏投機，只能輔助現股判斷；現股不續強時權證容易快速降溫",
-  "summary_warrant_price_view": "現股距認購主流履約價仍有 18.79% 空間，屬高想像但投機風險也高",
-  "generated_at": "2026-12-31T18:03:40+00:00",
+  "summary_warrant_price_view": "現股距認購主流履約價仍有 16.19% 空間，屬高想像但投機風險也高",
+  "generated_at": "2027-01-01T18:27:21+00:00",
   "timezone": "UTC",
   "charts": [
-    "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2317_2026-12-31/01_日線完整技術與籌碼分析圖.png",
-    "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2317_2026-12-31/02_周線完整技術與趨勢分析圖.png",
-    "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2317_2026-12-31/03_月線完整技術與長期趨勢分析圖.png",
-    "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2317_2026-12-31/04_權證完整分析圖.png",
-    "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2317_2026-12-31/05_同族群比較分析圖.png",
-    "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2317_2026-12-31/06_基本面分析圖.png"
+    "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2317_2027-01-01/01_日線完整技術與籌碼分析圖.png",
+    "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2317_2027-01-01/02_周線完整技術與趨勢分析圖.png",
+    "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2317_2027-01-01/03_月線完整技術與長期趨勢分析圖.png",
+    "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2317_2027-01-01/04_權證完整分析圖.png",
+    "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2317_2027-01-01/05_同族群比較分析圖.png",
+    "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2317_2027-01-01/06_基本面分析圖.png"
   ],
   "etf_change_rows": [],
   "tdcc_rows": [
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2317",
       "level": 1,
       "level_label": "1-999 股",
-      "people": 428247,
-      "shares": 97775894,
+      "people": 426693,
+      "shares": 97459067,
       "ratio": 0.69
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2317",
       "level": 2,
       "level_label": "1,000-5,000 股",
-      "people": 535600,
-      "shares": 1112010246,
-      "ratio": 7.9
+      "people": 533360,
+      "shares": 1107362499,
+      "ratio": 7.86
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2317",
       "level": 3,
       "level_label": "5,001-10,000 股",
-      "people": 82701,
-      "shares": 619035939,
-      "ratio": 4.39
+      "people": 82341,
+      "shares": 616301002,
+      "ratio": 4.37
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2317",
       "level": 4,
       "level_label": "10,001-15,000 股",
-      "people": 28180,
-      "shares": 351702384,
-      "ratio": 2.49
+      "people": 28040,
+      "shares": 349886445,
+      "ratio": 2.48
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2317",
       "level": 5,
       "level_label": "15,001-20,000 股",
-      "people": 14481,
-      "shares": 259142717,
-      "ratio": 1.84
+      "people": 14413,
+      "shares": 257932174,
+      "ratio": 1.83
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2317",
       "level": 6,
       "level_label": "20,001-30,000 股",
-      "people": 13727,
-      "shares": 341154178,
-      "ratio": 2.42
+      "people": 13698,
+      "shares": 340435795,
+      "ratio": 2.41
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2317",
       "level": 7,
       "level_label": "30,001-40,000 股",
-      "people": 6261,
-      "shares": 219799960,
-      "ratio": 1.56
+      "people": 6229,
+      "shares": 218629874,
+      "ratio": 1.55
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2317",
       "level": 8,
       "level_label": "40,001-50,000 股",
-      "people": 3818,
-      "shares": 173524420,
-      "ratio": 1.23
+      "people": 3808,
+      "shares": 173121497,
+      "ratio": 1.22
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2317",
       "level": 9,
       "level_label": "50,001-100,000 股",
-      "people": 6549,
-      "shares": 456039786,
-      "ratio": 3.23
+      "people": 6511,
+      "shares": 453237358,
+      "ratio": 3.21
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2317",
       "level": 10,
       "level_label": "100,001-200,000 股",
-      "people": 2771,
-      "shares": 375163669,
-      "ratio": 2.66
+      "people": 2763,
+      "shares": 374007282,
+      "ratio": 2.65
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2317",
       "level": 11,
       "level_label": "200,001-400,000 股",
-      "people": 1079,
-      "shares": 297440568,
+      "people": 1076,
+      "shares": 297194447,
       "ratio": 2.11
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2317",
       "level": 12,
       "level_label": "400,001-600,000 股",
-      "people": 334,
-      "shares": 163865937,
-      "ratio": 1.16
+      "people": 336,
+      "shares": 165168028,
+      "ratio": 1.17
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2317",
       "level": 13,
       "level_label": "600,001-800,000 股",
-      "people": 183,
-      "shares": 127231546,
-      "ratio": 0.9
+      "people": 176,
+      "shares": 122190831,
+      "ratio": 0.86
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2317",
       "level": 14,
       "level_label": "800,001-1,000,000 股",
       "people": 127,
-      "shares": 114052166,
+      "shares": 114040396,
       "ratio": 0.81
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2317",
       "level": 15,
       "level_label": "1,000,001 股以上",
-      "people": 829,
-      "shares": 9367810087,
-      "ratio": 66.55
+      "people": 831,
+      "shares": 9388783342,
+      "ratio": 66.7
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2317",
       "level": 16,
       "level_label": "差異或調整數",
-      "people": 1,
-      "shares": 3000,
+      "people": 2,
+      "shares": 3540,
       "ratio": 0.0
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2317",
       "level": 17,
       "level_label": "合計",
-      "people": 1124887,
+      "people": 1120402,
       "shares": 14075746497,
       "ratio": 100.0
     }
   ],
   "tdcc_history_rows": [
     {
-      "date": "20261224",
-      "total_people": 1124887,
+      "date": "20261231",
+      "total_people": 1120402,
       "total_shares": 14075746497,
-      "small_ratio": 12.98,
-      "mid_ratio": 8.0,
-      "large_ratio": 69.42,
-      "million_ratio": 66.55,
+      "small_ratio": 12.92,
+      "mid_ratio": 7.97,
+      "large_ratio": 69.54,
+      "million_ratio": 66.7,
       "small_ratio_change": null,
       "large_ratio_change": null,
       "million_ratio_change": null,
       "people_change": null
     }
   ],
-  "tdcc_history_chart": "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2317_2026-12-31/07_集保股權歷史趨勢圖.png",
+  "tdcc_history_chart": "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2317_2027-01-01/07_集保股權歷史趨勢圖.png",
   "broker_trading_period": "2026-12-31 to 2026-12-31 (no local broker-branch CSV imported；HiStock branch fetch failed: HTTP Error 403: Forbidden；nStock 2026-12-31 rows=20)",
   "broker_import_status": "券商分點：2026-12-31 to 2026-12-31；no local broker-branch CSV imported；HiStock branch fetch failed: HTTP Error 403: Forbidden；nStock 2026-12-31 rows=20",
   "broker_trading_latest_period": "2026-12-31",
@@ -1205,11 +1205,11 @@
       "region": "國內",
       "bias": "中性",
       "event_type": "股價",
-      "title": "鴻海股價224元封關盤中跌0.66%！壽險點名8檔避風港，2027能翻身嗎？",
+      "title": "鴻海股價224.5元遇夜盤跌509點！1月4日開紅盤守得住220嗎？",
       "source": "vocus.cc",
-      "published": "2026-12-31 04:44",
-      "published_ts": "2026-12-31T04:44:26+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zY2ZMRDlhUGJOTXZ1dUZzR1M4azljYVlOa2tvTnlKZ1Rub1lxRi1kR25GRjY2Nk81R2VDdkJ5aXVaUGMtMDAwYTJkZ0x3QzB1cU5lelZJQ0w5ZEFsTnfSAWNBVV95cUxOdTljMjU5SXBLRG10YzQxbkFBc09DaFFqeXlfZEFKRElwVS1LVGd0cDhqWlkxVjBESWwyRnQ0Sjh3c0NoRXA0TV8zTnVxYjA1NkRTck9SNjFZVGUtWEpyRzZwUkE?oc=5",
+      "published": "2027-01-01 12:20",
+      "published_ts": "2027-01-01T12:20:12+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FVEpZT05qWnFiNEVLeDhMU1NBb1JJclVXSzNmUjBhdV9KV3ZnN1JxSWlRNFF2NTg4MkE2a0l2dUFJaXkwWkxCbk5YOU1ubEhUeVJMUkZDQjI4WDkzLVHSAWNBVV95cUxNdXVvXy0xYVcyM2tKMlJxY05KWUtlbi1RRlhEQmFmWExvd0NHOU02d2lzRkNYUlBxdzJuYWRFQkhZYTZaaHEwYUFGTDZSYmNQSzNlSDNjS3JIc1daMGZ3d2lnSnM?oc=5",
       "reason": "標題未出現明確利多或利空關鍵字",
       "key_point": "觀察訊號；屬市場反應，需回到量價與支撐壓力驗證",
       "source_score": 2,
@@ -1220,12 +1220,28 @@
     {
       "region": "國內",
       "bias": "利多",
-      "event_type": "訂單",
-      "title": "鴻海股價225.5元封關戰Fed鷹訊！輝達跌2.46%，AI訂單擋得住升息嗎？",
+      "event_type": "籌碼",
+      "title": "鴻海外資2026買超21.6萬張！三大法人買35萬張股價卻跌2.6%，2027補漲嗎？",
       "source": "vocus.cc",
-      "published": "2026-12-31 01:11",
-      "published_ts": "2026-12-31T01:11:25+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVVEZwOFd0cEJzb3NNNDJGcERqNG5RZWxmSW1KaEh4QVVOVzNVVThpdVhfRVdiei1KY0Z6a1F5QnJpbGpXUmUzYnRtR1hDMDUtNE5KVTlWdC16cFZCLVHSAWNBVV95cUxNY1J4WE5vZmZtejctdTNkR2w0bTRpbk1DVFFOUEZERUxJVkVDdnFYSUtDSjlBZGFRbW5ZdGtVWk13azYzZnZvV0VLMjZLYjQ0emlVd3NKSVRPYXEzaXpOX3RvNW8?oc=5",
+      "published": "2027-01-01 04:18",
+      "published_ts": "2027-01-01T04:18:32+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mdDVTRmxzVkdsWUFIYlQzdzVyRGZ3cFVqYlR3YXNNVHJGekRrZzVhZEtKZlMyS3dOOVRzbXlxZ0hXVFIwZHhBRTB1WERlcnZMUTU5NWc5eHVuLWRsUEHSAWNBVV95cUxPQTRhZEt3bGw3ZHBqdVI2WEhvZDdrNW9hZTdHSFAzaHU1OVdjRXBVNlVRZV9SejduXzBsUE04UENvbV9Hc19mR3JNVG15Z0owVWwycnhsNzVCUENXWW5ZR2Y3cWc?oc=5",
+      "reason": "標題含需求、報價、獲利或評等偏正向關鍵字",
+      "key_point": "偏多訊號；搭配法人買賣超與股價位置判斷承接力",
+      "source_score": 2,
+      "source_tier": "一般來源",
+      "signal_grade": "B",
+      "signal_grade_note": "中可信，可作方向輔助"
+    },
+    {
+      "region": "國內",
+      "bias": "利多",
+      "event_type": "訂單",
+      "title": "鴻海AI伺服器2027拚Vera Rubin出貨！CPO交換器衝數倍，224.5元能漲嗎？",
+      "source": "vocus.cc",
+      "published": "2027-01-01 02:04",
+      "published_ts": "2027-01-01T02:04:57+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52TXZUSy15NmV6bXBWUnM5U3NmSGF4OFYxUWVXc1kxTkt6b0hhRlZnYm9uZmVCOGFZT0dyZHlsZExQeXZIc1J6ckhCUXpRa2VqOEJSYm9FeXdsUXZaNGfSAWNBVV95cUxOazNRUjdydDlfeS1TWkgySFNoNEZKbldaZktuMkd0dWp1eWhqVGpYWUVuSVpNZnMwX2pUSnhsWEl3dDl4cW9lcktvcWRNeUJyNmFuZHpYWnR0QmM3Vk5DWmhDbFU?oc=5",
       "reason": "標題含需求、報價、獲利或評等偏正向關鍵字",
       "key_point": "偏多訊號；確認訂單能見度、認列時程與毛利率",
       "source_score": 2,
@@ -1237,10 +1253,26 @@
       "region": "國內",
       "bias": "利多",
       "event_type": "籌碼",
+      "title": "鴻海2026全年外資買超21萬張 三大法人同步青睞",
+      "source": "自由財經",
+      "published": "2027-01-01 00:00",
+      "published_ts": "2027-01-01T00:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UZTh3TTlCak5BdVRNRFE5SUNGUG9RRlUyQ3lDaUVUODB4SFNmSjNCeVhqclpYaGZzcXVlTUhXNU00dVVGZDRHTGVobldVX2NJS3c0V0RUQ2tCQlgxYlpJ0gFkQVVfeXFMT25rNGU0eF9IQUtFRV8zRnVPY29aYTh2OTBUc2w3dUE3UkRaSW5xSGJtR3hOdnBDZ0VIS1ltcU1KallUUHZ3QVQxYmVQR1I3ZzNnTGZESnZaeDFjcFNZX1ZERVpEVw?oc=5",
+      "reason": "標題含需求、報價、獲利或評等偏正向關鍵字",
+      "key_point": "偏多訊號；搭配法人買賣超與股價位置判斷承接力",
+      "source_score": 3,
+      "source_tier": "主流財經",
+      "signal_grade": "B",
+      "signal_grade_note": "中可信，可作方向輔助"
+    },
+    {
+      "region": "國內",
+      "bias": "利多",
+      "event_type": "籌碼",
       "title": "三大法人買賣超 – 外資買超(2454)聯發科、(2317)鴻海，投信買超(8299)群聯、(3653)健策，法人合計買超378.42億元",
       "source": "永豐金證券",
-      "published": "2026-12-30 07:30",
-      "published_ts": "2026-12-30T07:30:51+00:00",
+      "published": "2026-12-31 08:00",
+      "published_ts": "2026-12-31T08:00:00+00:00",
       "link": "https://news.google.com/rss/articles/CBMixwRBVV95cUxOSDNpckkzLXpnUU0wNzVmVG1oSm9ET0dBYmVzR0hNNnJrZ2hLcmJ4NDk1ekEwcDJEWGJfQWRCdjdtdE5idmhoYUtWbVVSYWw4RGpwWnZDQ1VTa2tMdnlRb0FTai0tSjYwZzAyZWcyMFlfQ2xGUENXSFJNVHhBM29ETUVja1dlSXR2eEx1blAwcXdkSUwzN3dROHhORGk3eVR0a1RUUFpiRmFlYmt1ZE5tTkJYbFI3U1MzN3d4LWZyb3BoRE9vM25wdXZiOHZIcHVaczY0SGNWOTZLRmh0c20tTEdkOWhVdkhMVER4T19UMVRGUjNtbERCUHF3TTZ5WTNaT3pNaHREd0ViXzNISWhqQ25rU20tdF9mN0dESjZXUHNxQ0V0cE5NZzFPY1F6V280dlBrMlFUZnNOOWtRLWRSNnV1dGtMSnhnLXdQcnlaTHp4WGZ5OUwtazkyUUJqcXFwTkM0cGFoeUU0d29aTGhaM0xaVDI3bDMwWVB0N2x4WW84Tk9YT2pqRk9aa0FTUmw0alM2ZmVGV3hYb0d3VEluaUEtdkdVSUFuMXpqbGlpbnJfN05yVTZoUDRvU3plOEUySzVsWmNZZ2h1UXdraDhJUHEybkFUY25IWVdRU3JISm1Pb3hDRXY5M295dWticmVFcDU2TW53YUtzZldtZEs4TjN4ZFROODRLenBNQS10NVBrMy0weS1MU01hcWRPeEN0ZktzTi1iZ1l3clZSQnpFMnBxdzRrMVYtNk5ta2x3RFZBMHBWbE9r?oc=5",
       "reason": "標題含需求、報價、獲利或評等偏正向關鍵字",
       "key_point": "偏多訊號；搭配法人買賣超與股價位置判斷承接力",
@@ -1266,22 +1298,6 @@
       "signal_grade_note": "中可信，可作方向輔助"
     },
     {
-      "region": "國內",
-      "bias": "中性",
-      "event_type": "法說",
-      "title": "鴻海股價229元外資買1.17萬張！鴻華法說拚2028損益兩平，封關衝230嗎？",
-      "source": "vocus.cc",
-      "published": "2026-12-29 12:22",
-      "published_ts": "2026-12-29T12:22:39+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84cXVjMVdDUHVhTTF0d1gyaGN2c3FlcHIzRWxoZld2NW1xdW15RHNpd19PVzAzeW5ocXpmVThBMERwdG4wWUZ4RGhWRllyS2pSZUhWekdISlBnQ2ZGelHSAWNBVV95cUxPQTVnVnpOUUVZcEZWVWV2RGxkWDdlVHFZemt4bnE1LXJKdmRpaW1uMEhQRW8tQ2JjVE85dlRSU0hCbVFfSE5kZHViWHdidFZIcXRYcVZNcjRIbGJnX2tLWmFvSUk?oc=5",
-      "reason": "標題未出現明確利多或利空關鍵字",
-      "key_point": "觀察訊號；追蹤管理層展望、訂單與獲利率指引",
-      "source_score": 4,
-      "source_tier": "官方 / 公告",
-      "signal_grade": "A",
-      "signal_grade_note": "高可信，可納入估值/風險判讀"
-    },
-    {
       "region": "產業",
       "bias": "利多",
       "event_type": "產業",
@@ -1292,22 +1308,6 @@
       "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE04WUJjUmpUYkc0TlhXVTRfMGYwRFg5dy1MOGZpMVljMVdOR0h3WUJNYUVJOWZYU3VFOXQ5aUo4blBvdHM?oc=5",
       "reason": "標題含需求、報價、獲利或評等偏正向關鍵字",
       "key_point": "偏多訊號；作為背景訊號，需確認是否直接影響公司",
-      "source_score": 2,
-      "source_tier": "一般來源",
-      "signal_grade": "B",
-      "signal_grade_note": "中可信，可作方向輔助"
-    },
-    {
-      "region": "國內",
-      "bias": "利多",
-      "event_type": "籌碼",
-      "title": "三大法人買賣超 – 外資買超(2317)鴻海、(2379)瑞昱，投信買超(6669)緯穎、(3702)大聯大，法人合計買超43.55億元",
-      "source": "永豐金證券",
-      "published": "2026-12-16 08:00",
-      "published_ts": "2026-12-16T08:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMixgRBVV95cUxPTllMODE1N0lmbzJ2S0ljRU5MZ050aFRiZ01FWDBsVUp5RDRVZ0dkbk9JZzJ6YTNDLXpVSmFDYVFvbzZGVjhlejJRZmI1Y3BVb2NQdnJZUm9ZSk5qWkM1Tlo0clVQYWdtUnE2dnB0UmJxTGFOekEyUzQyekVSUlhYalFhOTlRN0xjQl9kR0QwajUwa2pqMk9UMXZjQkI5YnRUNWpCUW8yblZZa2V4ZG52OVktQzJoMFp4eHdkcGlMYWs2aHR1QUJ6RG1ZNmVVWmRtbFpTWXRvQWxWajgtRFpUZU12YW9uQVJxcmNJOVR2MWlTcVZ4amVVY3RzQmU1OHZ0emdQbmlyUW1HR0YtQ3IzYTE4T21nLWRIc0QydnEyVU45elRNVW96aVhXWThVU1J0RERyd1ZGbmFPSGdVRFk3RTVJSXU3TFJFYkIxdzM5VDRrWjJval9DeVJqTHlGTEhfNHZCczFscHRCcTdBWDV3U291RVdEYWF0VDJKLTFkT2RVVXBwWC1wZ1NhMEJka0kyeHJuajBFLXZMaFlMdkFnT0JHVW8zNGpUZThYbC0wSjFZQkNpZi1LTzBOd1h4XzgzZUJXQ1Nyc2Y0anUzYU9nZXEwZWFWX1M2RDhZVDBXOUJab0lHbkF5SW82ZFAtWVJZNERZWWVaMXJvaUtDcFVEMUVyQ29feWJkNGtHVndsamdjbHRheWNqdG91N09IdVpoSGNHWlpvVjB0N19ESmR5SGJwUGNWT2JvM3drNUtzWmxwZ2ZwcFE?oc=5",
-      "reason": "標題含需求、報價、獲利或評等偏正向關鍵字",
-      "key_point": "偏多訊號；搭配法人買賣超與股價位置判斷承接力",
       "source_score": 2,
       "source_tier": "一般來源",
       "signal_grade": "B",
@@ -1369,11 +1369,11 @@
       "region": "公告/法說",
       "bias": "利多",
       "event_type": "法說",
-      "title": "鴻海法說2》AI機櫃估高雙位數成長！劉揚偉喊「訂單能見度佳」：全年展望上修",
-      "source": "Yahoo股市",
+      "title": "緯來直擊鴻海法說會1》Q3獲利創新高！董座劉揚偉談期中選舉影響",
+      "source": "緯來新聞網",
       "published": "2026-11-12 08:00",
       "published_ts": "2026-11-12T08:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxNdmt3OEpDMlBMQWpCNl9nc1R3RHJVM1MyMWZjSktjcFAxUmtkcEhPSWVRSzRISzJOYU1EQVowak4zbmFNbGlaVmRPT0JNdGxIR1MwZjVLODRUMHNjcjFoSVUxTjlmZ0ZRczdJOTc3a3ZwTnF1TXBZYktON2hMY0pvMG04emRkczk2WHFWN1RzMUhpVEtlbDN4STVDVzQzWXhWTUR1YVptQXdERWQ1Ty1oU0FJcWNoWll2eTRvYVdYam40eTF6UFFWVVB2NXBiZjBKcnRTRVgzT0ZhZEJydDFsS3hzQjVzSlJ3NkxPUS1sUWU1NnVTd2RyTGVjRHo5M01wRmVjeUJvNUxadTU0aWpkRW1DbjVGQzhWb0R5dVB2ZWlUTksyQ3BROVFiSHZfMW9uZVMtQzA0Vm96UE9idTlNcW04QXNRRl9wbWJCa3hxSVBUVHIwQl9ZSmV2WWQ0dTlaUEIzamlhS2RsbGVfNU5qb3hIdVh2dTBIZzZ0T055QzIzZHpuV3dyWXZSbVB4VjdsM2JabjRHeDFwazNEdFhTSWlvMV9sM05QUTFnV0dnRy1rREc3bW42R2FlanlaWjhqdXVfRnotZG1zNXpsUzhkdGVzMmhseThYMDAwMW9qZDgtY2pIUzNoLU5LOUs0RldTUnRLOGJiYw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTGRLTE9LZXU2SDFjdXNNalRlaDdlRkJEdHoya1JjRzkzbG5GckRSVW9qVUphaVQ1M0VmN3VsVHBkZ1Jjd2hON2tYamxlWFZnZEh5Q2dhU0c1OW1Mc0I4SWZaQTVqQktpYXE2RjU2Q3htTGVXY0FRWHVTRWNuSk5OeFNSMHlYQQ?oc=5",
       "reason": "標題含需求、報價、獲利或評等偏正向關鍵字",
       "key_point": "偏多訊號；追蹤管理層展望、訂單與獲利率指引",
       "source_score": 4,
@@ -1402,48 +1402,48 @@
   ],
   "warrant_top_rows": [
     {
-      "warrant_id": "040534",
-      "warrant_name": "鴻海元大65購12",
-      "call_put": "認購",
-      "exercise_price": 223.5,
-      "trading_money": 1748360.0,
-      "trading_volume": 1422000.0
-    },
-    {
       "warrant_id": "048065",
       "warrant_name": "鴻海群益68購02",
       "call_put": "認購",
       "exercise_price": 240.0,
-      "trading_money": 1309380.0,
-      "trading_volume": 405000.0
+      "trading_money": 1267150.0,
+      "trading_volume": 401000.0
+    },
+    {
+      "warrant_id": "033149",
+      "warrant_name": "鴻海國泰65購01",
+      "call_put": "認購",
+      "exercise_price": 250.0,
+      "trading_money": 1083400.0,
+      "trading_volume": 1040000.0
     },
     {
       "warrant_id": "048019",
       "warrant_name": "鴻海富邦67購02",
       "call_put": "認購",
       "exercise_price": 235.0,
-      "trading_money": 1057930.0,
-      "trading_volume": 622000.0
+      "trading_money": 911680.0,
+      "trading_volume": 555000.0
     },
     {
-      "warrant_id": "047049",
-      "warrant_name": "鴻海富邦66購07",
+      "warrant_id": "044307",
+      "warrant_name": "鴻海富邦65購07",
       "call_put": "認購",
-      "exercise_price": 260.0,
-      "trading_money": 786220.0,
-      "trading_volume": 431000.0
+      "exercise_price": 250.0,
+      "trading_money": 699900.0,
+      "trading_volume": 298000.0
     },
     {
-      "warrant_id": "046954",
-      "warrant_name": "鴻海元大69購02",
-      "call_put": "認購",
-      "exercise_price": 293.5,
-      "trading_money": 772740.0,
-      "trading_volume": 671000.0
+      "warrant_id": "04581T",
+      "warrant_name": "鴻海台新63售05",
+      "call_put": "認售",
+      "exercise_price": 200.0,
+      "trading_money": 680000.0,
+      "trading_volume": 200000.0
     }
   ],
   "prediction_history_status": "已記錄分週期預測快照，待後續交易日回測校準",
-  "html_report": "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2317_2026-12-31/index.html",
+  "html_report": "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2317_2027-01-01/index.html",
   "llm_training_status": {
     "ok": true,
     "count": 200,
@@ -1452,7 +1452,7 @@
       "ok": true,
       "path": "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/technical_training_dashboard.html",
       "summary": {
-        "generated_at": "2026-12-31T18:03:43+00:00",
+        "generated_at": "2027-01-01T18:27:24+00:00",
         "examples": 200,
         "stocks": 2,
         "quality_counts": {
@@ -1474,7 +1474,7 @@
             "unlabeled_quality": 0,
             "top_source": "rolling_ohlcv_backtest",
             "top_tags": "其他電子業通用樣本",
-            "latest_sample_date": "2026-09-30"
+            "latest_sample_date": "2026-10-01"
           },
           {
             "industry": "半導體業",
@@ -1487,7 +1487,7 @@
             "unlabeled_quality": 0,
             "top_source": "rolling_ohlcv_backtest",
             "top_tags": "ASIC交換晶片、DRAM / 利基型記憶體",
-            "latest_sample_date": "2026-09-30"
+            "latest_sample_date": "2026-10-01"
           }
         ],
         "tag_counts": {
@@ -1506,7 +1506,7 @@
             "mid_quality": 0,
             "low_quality": 0,
             "unlabeled_quality": 0,
-            "latest_sample_date": "2026-09-30"
+            "latest_sample_date": "2026-10-01"
           },
           {
             "tag": "DRAM / 利基型記憶體",
@@ -1518,7 +1518,7 @@
             "mid_quality": 0,
             "low_quality": 0,
             "unlabeled_quality": 0,
-            "latest_sample_date": "2026-09-30"
+            "latest_sample_date": "2026-10-01"
           },
           {
             "tag": "其他電子業通用樣本",
@@ -1530,13 +1530,13 @@
             "mid_quality": 0,
             "low_quality": 0,
             "unlabeled_quality": 0,
-            "latest_sample_date": "2026-09-30"
+            "latest_sample_date": "2026-10-01"
           }
         ],
         "source_counts": {
           "rolling_ohlcv_backtest": 200
         },
-        "latest_sample_date": "2026-09-30",
+        "latest_sample_date": "2026-10-01",
         "manifest": {
           "generated_at": "",
           "requested_stocks": 0,
@@ -1545,7 +1545,7 @@
         }
       }
     },
-    "content_sha256": "0ed1832385868e3da7e9892175351bbc04b49b38c66473997b5c3351f8440496",
+    "content_sha256": "939ede0d0ab35422bdb327e9168ba779b216d0e51800176a0365ee0e3e651be1",
     "message": "已輸出 200 筆 LLM 技術訓練樣本"
   }
 }
