@@ -4,28 +4,28 @@
   "source": "FinMind TaiwanStockPrice",
   "data_source": "FinMind TaiwanStockPrice / Python matplotlib",
   "industry_category": "半導體業",
-  "data_period": "2025-12-31 to 2026-12-31",
+  "data_period": "2026-01-02 to 2026-12-31",
   "data_date": "2026-12-31",
-  "ohlcv_start": "2025-12-31",
+  "ohlcv_start": "2026-01-02",
   "ohlcv_end": "2026-12-31",
   "last_daily_k_date": "2026-12-31",
-  "valid_trading_days": 242,
+  "valid_trading_days": 241,
   "ohlcv_python_status": "OK: OHLCV loaded into pandas DataFrame and PNG charts generated",
   "chart_display_period": "1y daily / weekly / monthly resampled from same OHLCV period",
-  "institutional_period": "2025-12-31 to 2026-12-31 (OK; investors=外資, 外資自營商, 投信, 自營商自行, 自營商避險)",
+  "institutional_period": "2026-01-02 to 2026-12-31 (OK; investors=外資, 外資自營商, 投信, 自營商自行, 自營商避險)",
   "institutional_latest_period": "2026-12-31",
   "government_bank_period": "2026-12-17 to 2026-12-31 (OK；最近 10 個交易日；原始單位張，已轉換為股；外資/投信交叉驗證通過 10/10)",
   "government_bank_latest_period": "2026-12-31",
-  "margin_period": "2025-12-31 to 2026-12-31 (OK; fields=MarginPurchaseTodayBalance, ShortSaleTodayBalance; 融資餘額校驗OK; 融券餘額校驗OK)",
+  "margin_period": "2026-01-02 to 2026-12-31 (OK; fields=MarginPurchaseTodayBalance, ShortSaleTodayBalance; 融資餘額校驗OK; 融券餘額校驗OK)",
   "margin_latest_period": "2026-12-31",
   "warrant_period": "not fetched (TWSE basic rows not matched; used FinMind warrant name fallback)",
   "warrant_latest_period": "not fetched",
-  "fundamental_period": "revenue 2024-07-01 to 2026-12-01; PER/PBR 2025-12-31 to 2026-12-31; EPS 2021-12-31 to 2026-09-30; profitability 2021-12-31 to 2026-09-30; quarterly_detail 2021-12-31 to 2026-09-30 (OK revenue_rows=30; per_rows=242; eps_rows=20; profitability_rows=20; quarterly_detail_rows=20)",
+  "fundamental_period": "revenue 2024-07-01 to 2026-12-01; PER/PBR 2026-01-02 to 2026-12-31; EPS 2022-03-31 to 2026-09-30; profitability 2022-03-31 to 2026-09-30; quarterly_detail 2022-03-31 to 2026-09-30 (OK revenue_rows=30; per_rows=241; eps_rows=19; profitability_rows=19; quarterly_detail_rows=19)",
   "revenue_latest_period": "2026-11",
   "quarterly_latest_period": "2026-09-30",
   "major_holder_period": "not available; no complete natural person major-holder list claimed",
-  "tdcc_period": "20261224 (OK; rows=17)",
-  "tdcc_latest_period": "20261224",
+  "tdcc_period": "20261231 (OK; rows=17)",
+  "tdcc_latest_period": "20261231",
   "etf_latest_period": "2026-12-31",
   "etf_holding_change_period": "2026-12-31 (OK; holders=81, active_candidates=34; changes=0)",
   "peer_source_and_list": "peer_themes.json theme rules + FinMind TaiwanStockInfo + TaiwanStockPrice OHLCV; compared=2330(2330), 聯電(2303), 力積電(6770), 世界(5347), 漢磊(3707); failures=none",
@@ -340,14 +340,14 @@
     "主要風險要和同族群分開看：資本支出壓力（先進製程與海外新廠建置）、地緣政治與出口管制風險、AI晶片大客戶集中度。"
   ],
   "etf_display_status": "持有快照 2026-12-31，未命中最新異動",
-  "tdcc_display_status": "20261224；大額 86.81% / 小額 6.39%",
+  "tdcc_display_status": "20261231；大額 86.86% / 小額 6.39%",
   "warrant_display_status": "TWSE basic rows not matched; used FinMind warrant name fallback",
   "fundamental_display_status": "月營收、估值與正式 EPS 已取得",
   "fundamental_profitability_summary": "2026Q3 毛利率 66.41%（年變化 +6.96 個百分點）、營業利益率 58.65%（年變化 +8.08 個百分點）",
   "fundamental_quarterly_summary": "2026Q3 營業費用率 7.79%（年變化 -1.07 個百分點）、稅後淨利率 51.09%（年變化 +5.45 個百分點）、ROE 7.59%（年變化 +1.45 個百分點）",
   "fundamental_net_income_eps_summary": "2026Q3 稅後純益 7,633.41 億元（YoY +68.97%）；2026Q3 EPS 29.43 元（YoY +68.75%），近四季 EPS 98.27 元",
   "revenue_trend_summary": "2026-11 月營收 5,619.07 億元；MoM -4.26%；YoY 63.53%；近 3 個月累計 YoY 59.36%；近 12 個月滾動營收 YoY 43.45%；連續 18 個月年增為正",
-  "fundamental_price_estimate_summary": "悲觀 1922 元 / 中性 3260 元 / 樂觀 3978 元；產業模型：晶圓代工毛利率/PER（PER 下限 14.0x / 上限 48.0x）；加權框架：成長電子；近四季 EPS 98.27；預測 EPS 估 141.89（成長假設 +35.0%）；估值 PER 21.9x / 25.8x / 35.1x；估值信心 95/100；稅後純益因子：YoY +69.0% / 最新季 7633.41 億元，已納入預測 EPS 與 PER 品質調整；月營收推下一季 EPS 38.29（年化 153.16；季節性係數 1.02 / 歷史營收轉EPS效率 / 近3月營收YoY +59.4% / 最新月營收YoY +63.5% / 近12月營收YoY +43.4% / 毛利率年變化 +7.0ppt）；催化溢價：月營收年增雙位數、近四季 EPS 明顯成長、稅後純益年增（+12%）；目前 PER 21.9x 納入中性估值權重；歷史 PER 分位 Q25/Q50/Q75=27.6x/28.8x/31.4x；目前 PER 位於近一年 9% 分位；市場情境 20x/25x/30x=1965/2457/2948 元；模型推估：EPS/PER 3656 元（預測 EPS 141.89 × 中性 PER 25.8x）、稅後純益/EPS 3292 元（稅後純益YoY +69.0% / 最新季 7633.41億元 × 中性 PER 25.8x）、月營收推估EPS 3947 元（下一季EPS估 38.29 ×4 × PER 25.8x / 信心高）、PBR/ROE 683 元（ROE 對應合理 PBR）、技術型態 2233 元（上升通道 接近壓力，突破後上看 / 量能待確認 / 有效性高78）、法人籌碼成本 2215 元（外資 / 投信近20與60日加碼成本）、同族群動能 1922 元（同族群中位報酬 +28.1% / 本股 +38.7%）、事件影響 2222 元（未來45天 台指期結算、月底作帳；科技出口型加權 +3.4% / 當日震盪 1.9%）、殖利率 2284 元（現殖利率 1.02% / 中位 0.96%）；有效模型權重：EPS/PER 33%、稅後純益/EPS 5%、月營收推估EPS 28%、技術型態 8%、法人籌碼成本 10%、同族群動能 13%、事件影響 1%、殖利率 2%；停用模型：PBR/ROE（非資產型公司且PBR/ROE結果為離群值）；多模型加權參考 3260 元；歷史 PBR 分位 Q25/Q50/Q75=8.91x/9.71x/10.23x；ROE/PB 交叉參考 683 元；技術型態目標 2233 元（15日上升通道 / 型態分 5.5 / 目標可信高78）；法人籌碼成本 外資 2224 元 / 投信 2206 元；同族群相對動能參考 1922 元（同族群中位報酬 +28.1% / 本股 +38.7%）；殖利率模型 2284 元（現殖利率 1.02% / 中位 0.96%）；現價 2150.00 元，較中性估值 -34.0%；現價低於中性估值，具估值修復空間；合理偏低區：若技術面轉強，具估值修復條件",
+  "fundamental_price_estimate_summary": "悲觀 1982 元 / 中性 3266 元 / 樂觀 3978 元；產業模型：晶圓代工毛利率/PER（PER 下限 14.0x / 上限 48.0x）；加權框架：成長電子；近四季 EPS 98.27；預測 EPS 估 141.89（成長假設 +35.0%）；估值 PER 21.9x / 25.8x / 35.2x；估值信心 95/100；稅後純益因子：YoY +69.0% / 最新季 7633.41 億元，已納入預測 EPS 與 PER 品質調整；月營收推下一季 EPS 38.29（年化 153.16；季節性係數 1.02 / 歷史營收轉EPS效率 / 近3月營收YoY +59.4% / 最新月營收YoY +63.5% / 近12月營收YoY +43.4% / 毛利率年變化 +7.0ppt）；催化溢價：月營收年增雙位數、近四季 EPS 明顯成長、稅後純益年增（+12%）；目前 PER 21.9x 納入中性估值權重；歷史 PER 分位 Q25/Q50/Q75=27.6x/28.8x/31.4x；目前 PER 位於近一年 9% 分位；市場情境 20x/25x/30x=1965/2457/2948 元；模型推估：EPS/PER 3656 元（預測 EPS 141.89 × 中性 PER 25.8x）、稅後純益/EPS 3292 元（稅後純益YoY +69.0% / 最新季 7633.41億元 × 中性 PER 25.8x）、月營收推估EPS 3947 元（下一季EPS估 38.29 ×4 × PER 25.8x / 信心高）、PBR/ROE 683 元（ROE 對應合理 PBR）、技術型態 2233 元（上升通道 接近壓力，突破後上看 / 量能待確認 / 有效性高78）、法人籌碼成本 2215 元（外資 / 投信近20與60日加碼成本）、同族群動能 1982 元（同族群中位報酬 +27.8% / 本股 +35.6%）、事件影響 2205 元（未來45天 台指期結算、月底作帳；科技出口型加權 +2.6% / 當日震盪 1.9%）、殖利率 2284 元（現殖利率 1.02% / 中位 0.96%）；有效模型權重：EPS/PER 33%、稅後純益/EPS 5%、月營收推估EPS 28%、技術型態 8%、法人籌碼成本 10%、同族群動能 13%、事件影響 1%、殖利率 2%；停用模型：PBR/ROE（非資產型公司且PBR/ROE結果為離群值）；多模型加權參考 3266 元；歷史 PBR 分位 Q25/Q50/Q75=8.92x/9.71x/10.24x；ROE/PB 交叉參考 683 元；技術型態目標 2233 元（15日上升通道 / 型態分 5.5 / 目標可信高78）；法人籌碼成本 外資 2224 元 / 投信 2206 元；同族群相對動能參考 1982 元（同族群中位報酬 +27.8% / 本股 +35.6%）；殖利率模型 2284 元（現殖利率 1.02% / 中位 0.96%）；現價 2150.00 元，較中性估值 -34.2%；現價低於中性估值，具估值修復空間；合理偏低區：若技術面轉強，具估值修復條件",
   "fundamental_support_summary": "是否支持股價：支持度偏強。理由：近 3 個月營收動能改善、最新月營收年增雙位數、正式 EPS 年增、毛利率較去年同期改善、營業利益率較去年同期改善、稅後純益年增、稅後淨利率較去年同期改善、ROE 較去年同期改善、營業費用率較去年同期下降。",
   "prediction_backtest_dashboard": {
     "forecast_contract_version": "forecast-horizons-v1",
@@ -370,14 +370,14 @@
     "rows": []
   },
   "peer_strength_ranking": {
-    "summary": "2330(2330) 族群強弱排名第 2/5，期間報酬 +38.7%，相對中位數 +10.6%，屬於中段股（2025-12-31 至 2026-12-31，價格報酬、未含息）",
+    "summary": "2330(2330) 族群強弱排名第 2/5，期間報酬 +35.6%，相對中位數 +7.8%，屬於中段股（2026-01-02 至 2026-12-31，價格報酬、未含息）",
     "rows": [
       {
         "rank": 1,
         "label": "聯電(2303)",
         "stock_id": "2303",
-        "return_pct": 68.52791878172587,
-        "relative_to_median": 40.40631183275735,
+        "return_pct": 70.43121149897328,
+        "relative_to_median": 42.58722450005672,
         "product_overlap_score": 0.4699999999999999,
         "correlation": null,
         "strength_score": 94.82,
@@ -388,11 +388,11 @@
         "rank": 2,
         "label": "2330(2330)",
         "stock_id": "2330",
-        "return_pct": 38.70967741935485,
-        "relative_to_median": 10.588070470386327,
+        "return_pct": 35.64668769716087,
+        "relative_to_median": 7.802700698244308,
         "product_overlap_score": 1.0,
         "correlation": null,
-        "strength_score": 76.38818255052362,
+        "strength_score": 75.4968642234382,
         "position": "中段",
         "is_target": true
       },
@@ -400,7 +400,7 @@
         "rank": 3,
         "label": "世界(5347)",
         "stock_id": "5347",
-        "return_pct": 28.12160694896852,
+        "return_pct": 27.843986998916563,
         "relative_to_median": 0.0,
         "product_overlap_score": 0.4699999999999999,
         "correlation": null,
@@ -412,11 +412,11 @@
         "rank": 4,
         "label": "力積電(6770)",
         "stock_id": "6770",
-        "return_pct": 20.73324905183314,
-        "relative_to_median": -7.3883578971353785,
+        "return_pct": 13.42042755344417,
+        "relative_to_median": -14.423559445472392,
         "product_overlap_score": 1.0,
         "correlation": null,
-        "strength_score": 36.635725472916675,
+        "strength_score": 34.38446097744884,
         "position": "落後",
         "is_target": false
       },
@@ -424,8 +424,8 @@
         "rank": 5,
         "label": "漢磊(3707)",
         "stock_id": "3707",
-        "return_pct": -9.073359073359072,
-        "relative_to_median": -37.19496602232759,
+        "return_pct": -12.777777777777771,
+        "relative_to_median": -40.621764776694334,
         "product_overlap_score": 0.0,
         "correlation": null,
         "strength_score": 8.0,
@@ -589,7 +589,7 @@
       },
       {
         "factor": "估值/技術上緣",
-        "value": "3260.0 / 3978.0 / 2232.5",
+        "value": "3266.0 / 3978.0 / 2232.5",
         "effect": "避免單一模型喊價"
       },
       {
@@ -628,7 +628,7 @@
       "display_probability": "中"
     },
     "signals": {
-      "neutral_gap_pct": 51.63,
+      "neutral_gap_pct": 51.91,
       "technical_score": 68.2,
       "atr_pct": 3.07,
       "backtest_direction_hit_rate": 50.0,
@@ -664,7 +664,7 @@
   },
   "bidirectional_price_forecast_summary": "雙向預測：偏多，基準情境為上行測壓（探索性情境）；上行 2288.9（中）/ 下行 2043.4（低）/ 區間 2043.4-2288.9（中）。",
   "event_calendar_backtest": {
-    "summary": "市場事件樣本偏多；未來45天事件 2 筆，20日影響分數 +3.3",
+    "summary": "市場事件樣本偏多；未來45天事件 2 筆，20日影響分數 +2.5",
     "rows": [
       {
         "event_type": "月底作帳",
@@ -674,11 +674,11 @@
         "avg_0d": 0.7986381145647972,
         "win_0d": 41.66666666666667,
         "avg_range_0d": 2.2180223972925392,
-        "avg_5d": 1.8758572635290722,
+        "avg_5d": 1.2938601418962532,
         "win_5d": 71.42857142857143,
-        "avg_20d": 3.929886795433705,
+        "avg_20d": 2.9732658240574668,
         "win_20d": 57.14285714285714,
-        "avg_60d": 12.202152114898398,
+        "avg_60d": 12.215635375303405,
         "win_60d": 75.0,
         "direction": "略偏多"
       },
@@ -690,11 +690,11 @@
         "avg_0d": -0.0958092194684822,
         "win_0d": 50.0,
         "avg_range_0d": 1.7548602122827597,
-        "avg_5d": 6.316976779912632,
+        "avg_5d": 5.637980138007676,
         "win_5d": 100.0,
-        "avg_20d": 5.749087760552927,
+        "avg_20d": 4.633029960613983,
         "win_20d": 50.0,
-        "avg_60d": 12.703221395456373,
+        "avg_60d": 12.716704655861378,
         "win_60d": 75.0,
         "direction": "略偏多"
       },
@@ -706,11 +706,11 @@
         "avg_0d": 1.6816942925544947,
         "win_0d": 75.0,
         "avg_range_0d": 1.9513801325377256,
-        "avg_5d": 0.4838987269003473,
+        "avg_5d": -0.05929858662361713,
         "win_5d": 40.0,
-        "avg_20d": 5.5636440940760385,
+        "avg_20d": 4.4475862941370945,
         "win_20d": 50.0,
-        "avg_60d": 9.287657903829782,
+        "avg_60d": 9.301141164234789,
         "win_60d": 50.0,
         "direction": "略偏多"
       },
@@ -722,11 +722,11 @@
         "avg_0d": 0.0009555273546392809,
         "win_0d": 50.0,
         "avg_range_0d": 1.6544109138228713,
-        "avg_5d": 2.57536919689413,
+        "avg_5d": 2.032171883370166,
         "win_5d": 66.66666666666666,
-        "avg_20d": 4.031499831355988,
+        "avg_20d": 3.07487885997975,
         "win_20d": 64.28571428571429,
-        "avg_60d": 13.043581306376185,
+        "avg_60d": 13.057064566781191,
         "win_60d": 83.33333333333334,
         "direction": "偏多"
       },
@@ -786,11 +786,11 @@
         "avg_0d": 1.3947985179655276,
         "win_0d": 50.0,
         "avg_range_0d": 2.521446583190503,
-        "avg_5d": -0.6147146201153071,
+        "avg_5d": -1.1579119336392716,
         "win_5d": 60.0,
-        "avg_20d": 0.8386580196352387,
+        "avg_20d": -0.05418822031591648,
         "win_20d": 60.0,
-        "avg_60d": 9.761221682901661,
+        "avg_60d": 9.774704943306668,
         "win_60d": 75.0,
         "direction": "中性"
       }
@@ -806,8 +806,8 @@
         "backtest_count": 15,
         "expected_0d": 0.0009555273546392809,
         "expected_day_range": 1.6544109138228713,
-        "expected_5d": 2.57536919689413,
-        "expected_20d": 4.031499831355988,
+        "expected_5d": 2.032171883370166,
+        "expected_20d": 3.07487885997975,
         "win_20d": 64.28571428571429,
         "direction": "偏多"
       },
@@ -821,8 +821,8 @@
         "backtest_count": 15,
         "expected_0d": 0.7986381145647972,
         "expected_day_range": 2.2180223972925392,
-        "expected_5d": 1.8758572635290722,
-        "expected_20d": 3.929886795433705,
+        "expected_5d": 1.2938601418962532,
+        "expected_20d": 2.9732658240574668,
         "win_20d": 57.14285714285714,
         "direction": "略偏多"
       }
@@ -919,7 +919,7 @@
     "summary": "技術可行性中（68）；多頭排列，型態可信67，量比0.62，ATR 3.1%"
   },
   "news_display_status": "新聞面偏利多（利多 3 / 利空 1 / 中性 4；高可信 1 則）",
-  "disclosure_display_status": "近 120 天公告/法說追蹤 5 則（法說會 3 / 公告 2）",
+  "disclosure_display_status": "近 120 天公告/法說追蹤 7 則（法說會 4 / 公告 3）",
   "summary_one_line": "中性偏弱，偏多震盪；站穩 MA10 2132.50 並突破 2180.00 才有續攻機會，跌破 2141.00 轉防守。",
   "summary_overall": "中性偏弱；收盤站上 MA5, MA5 高於 MA10, MA10 上方且投信 5/10 日偏買",
   "summary_tomorrow": "偏多震盪",
@@ -982,188 +982,188 @@
   "summary_warrant_signal": "中性",
   "summary_warrant_plain": "權證資料不足，暫不做白話解讀",
   "summary_warrant_price_view": "權證熱區不足，暫不評估股價位置",
-  "generated_at": "2026-12-31T18:01:35+00:00",
+  "generated_at": "2027-01-01T18:25:16+00:00",
   "timezone": "UTC",
   "charts": [
-    "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2330_2026-12-31/01_日線完整技術與籌碼分析圖.png",
-    "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2330_2026-12-31/02_周線完整技術與趨勢分析圖.png",
-    "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2330_2026-12-31/03_月線完整技術與長期趨勢分析圖.png",
-    "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2330_2026-12-31/04_權證完整分析圖.png",
-    "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2330_2026-12-31/05_同族群比較分析圖.png",
-    "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2330_2026-12-31/06_基本面分析圖.png"
+    "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2330_2027-01-01/01_日線完整技術與籌碼分析圖.png",
+    "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2330_2027-01-01/02_周線完整技術與趨勢分析圖.png",
+    "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2330_2027-01-01/03_月線完整技術與長期趨勢分析圖.png",
+    "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2330_2027-01-01/04_權證完整分析圖.png",
+    "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2330_2027-01-01/05_同族群比較分析圖.png",
+    "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2330_2027-01-01/06_基本面分析圖.png"
   ],
   "etf_change_rows": [],
   "tdcc_rows": [
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2330",
       "level": 1,
       "level_label": "1-999 股",
-      "people": 2790239,
-      "shares": 334485898,
+      "people": 2778364,
+      "shares": 333648647,
       "ratio": 1.28
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2330",
       "level": 2,
       "level_label": "1,000-5,000 股",
-      "people": 486218,
-      "shares": 930831235,
+      "people": 485163,
+      "shares": 928706307,
       "ratio": 3.58
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2330",
       "level": 3,
       "level_label": "5,001-10,000 股",
-      "people": 55980,
-      "shares": 399229399,
+      "people": 55880,
+      "shares": 398609108,
       "ratio": 1.53
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2330",
       "level": 4,
       "level_label": "10,001-15,000 股",
-      "people": 18278,
-      "shares": 223860042,
+      "people": 18235,
+      "shares": 223385700,
       "ratio": 0.86
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2330",
       "level": 5,
       "level_label": "15,001-20,000 股",
-      "people": 8574,
-      "shares": 150535628,
-      "ratio": 0.58
+      "people": 8551,
+      "shares": 150093356,
+      "ratio": 0.57
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2330",
       "level": 6,
       "level_label": "20,001-30,000 股",
-      "people": 8039,
-      "shares": 196587915,
+      "people": 8015,
+      "shares": 196046429,
       "ratio": 0.75
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2330",
       "level": 7,
       "level_label": "30,001-40,000 股",
-      "people": 3741,
-      "shares": 129958040,
+      "people": 3734,
+      "shares": 129695331,
       "ratio": 0.5
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2330",
       "level": 8,
       "level_label": "40,001-50,000 股",
-      "people": 2096,
-      "shares": 94621529,
+      "people": 2099,
+      "shares": 94683454,
       "ratio": 0.36
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2330",
       "level": 9,
       "level_label": "50,001-100,000 股",
-      "people": 4142,
-      "shares": 288138395,
+      "people": 4137,
+      "shares": 287925497,
       "ratio": 1.11
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2330",
       "level": 10,
       "level_label": "100,001-200,000 股",
-      "people": 2074,
-      "shares": 290483375,
-      "ratio": 1.12
+      "people": 2070,
+      "shares": 290057460,
+      "ratio": 1.11
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2330",
       "level": 11,
       "level_label": "200,001-400,000 股",
-      "people": 1335,
-      "shares": 374769794,
-      "ratio": 1.44
+      "people": 1330,
+      "shares": 372861068,
+      "ratio": 1.43
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2330",
       "level": 12,
       "level_label": "400,001-600,000 股",
-      "people": 574,
-      "shares": 279612583,
-      "ratio": 1.07
+      "people": 581,
+      "shares": 282682151,
+      "ratio": 1.09
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2330",
       "level": 13,
       "level_label": "600,001-800,000 股",
-      "people": 339,
-      "shares": 235224063,
-      "ratio": 0.9
+      "people": 335,
+      "shares": 232073354,
+      "ratio": 0.89
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2330",
       "level": 14,
       "level_label": "800,001-1,000,000 股",
-      "people": 220,
-      "shares": 196677180,
+      "people": 218,
+      "shares": 194928179,
       "ratio": 0.75
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2330",
       "level": 15,
       "level_label": "1,000,001 股以上",
-      "people": 1467,
-      "shares": 21807355578,
-      "ratio": 84.09
+      "people": 1473,
+      "shares": 21816970929,
+      "ratio": 84.13
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2330",
       "level": 16,
       "level_label": "差異或調整數",
-      "people": 4,
-      "shares": 5684,
+      "people": 1,
+      "shares": 2000,
       "ratio": 0.0
     },
     {
-      "date": "20261224",
+      "date": "20261231",
       "stock_id": "2330",
       "level": 17,
       "level_label": "合計",
-      "people": 3383316,
+      "people": 3370185,
       "shares": 25932364970,
       "ratio": 100.0
     }
   ],
   "tdcc_history_rows": [
     {
-      "date": "20261224",
-      "total_people": 3383316,
+      "date": "20261231",
+      "total_people": 3370185,
       "total_shares": 25932364970,
       "small_ratio": 6.390000000000001,
-      "mid_ratio": 3.67,
-      "large_ratio": 86.81,
-      "million_ratio": 84.09,
+      "mid_ratio": 3.6500000000000004,
+      "large_ratio": 86.86,
+      "million_ratio": 84.13,
       "small_ratio_change": null,
       "large_ratio_change": null,
       "million_ratio_change": null,
       "people_change": null
     }
   ],
-  "tdcc_history_chart": "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2330_2026-12-31/07_集保股權歷史趨勢圖.png",
+  "tdcc_history_chart": "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2330_2027-01-01/07_集保股權歷史趨勢圖.png",
   "broker_trading_period": "2026-12-31 to 2026-12-31 (no local broker-branch CSV imported；HiStock branch fetch failed: HTTP Error 403: Forbidden；nStock 2026-12-31 rows=20)",
   "broker_import_status": "券商分點：2026-12-31 to 2026-12-31；no local broker-branch CSV imported；HiStock branch fetch failed: HTTP Error 403: Forbidden；nStock 2026-12-31 rows=20",
   "broker_trading_latest_period": "2026-12-31",
@@ -1210,22 +1210,6 @@
       "region": "國內",
       "bias": "中性",
       "event_type": "產業",
-      "title": "台股封關！台積電、聯發科、欣興、穩懋…哪些能抱股過年？老手盤點10檔目標價一表看",
-      "source": "今周刊",
-      "published": "2026-12-31 04:09",
-      "published_ts": "2026-12-31T04:09:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRlBQSndzMFRsVnVxU1ZrbEU2ZWV6SWw5NUdWVTRTWGdFWVpGTDRvbEozZmpfQVVKbHE2NHVvakVoS1dvRFUwZDBaZ3dWbHpCMnJvUnppS0NBSVVCcnFuNnNRTzU5Z3pxMzBWZmtxdXlPdlZlaWNQSEpPck9wWDRSMA?oc=5",
-      "reason": "標題未出現明確利多或利空關鍵字",
-      "key_point": "觀察訊號；作為背景訊號，需確認是否直接影響公司",
-      "source_score": 2,
-      "source_tier": "一般來源",
-      "signal_grade": "B",
-      "signal_grade_note": "一般可信，需搭配量價確認"
-    },
-    {
-      "region": "國內",
-      "bias": "中性",
-      "event_type": "產業",
       "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00406A 主動中信台灣收益、0056 元大高股息、2330 台積電、00919 群益台灣精選高息(1230)｜豐雲學堂2026 年 12 月",
       "source": "永豐金證券",
       "published": "2026-12-30 11:39",
@@ -1237,6 +1221,38 @@
       "source_tier": "一般來源",
       "signal_grade": "B",
       "signal_grade_note": "一般可信，需搭配量價確認"
+    },
+    {
+      "region": "國內",
+      "bias": "中性",
+      "event_type": "籌碼",
+      "title": "2026.12.30 台積電（2330）｜外資摩根士丹利｜資本支出上看850億美元，為何仍維持3,088元？",
+      "source": "vocus.cc",
+      "published": "2026-12-30 03:12",
+      "published_ts": "2026-12-30T03:12:44+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4aVlCVXJicGdybkIzZDZGTGpHRFZOODRUSHdneXhlRnZUMjMxZ09FUVBXT3pIQ3gwSFJ2czUwYnRIT3hpWmZ0cm8zM2hsclE1ZTZiS2UwcVBtUHRtSXfSAWNBVV95cUxOM0h0S1ltWDhOb0NDMjJNdEF3ZE1fYlZmeG8yc2pObnBKaFE5Yno0ci05R19HVHEycHNYZDlmZWozR1NyQTVxSEZGbmNId3I2alE3YXZYOTMyeWlxUGdmdEhDbGc?oc=5",
+      "reason": "標題未出現明確利多或利空關鍵字",
+      "key_point": "觀察訊號；搭配法人買賣超與股價位置判斷承接力",
+      "source_score": 2,
+      "source_tier": "一般來源",
+      "signal_grade": "B",
+      "signal_grade_note": "一般可信，需搭配量價確認"
+    },
+    {
+      "region": "國內",
+      "bias": "中性",
+      "event_type": "財報",
+      "title": "外資大摩MS看2330台積電2026年第四季財報與2027年財測前瞻；重申「優於大盤」（OW）評等",
+      "source": "vocus.cc",
+      "published": "2026-12-30 00:16",
+      "published_ts": "2026-12-30T00:16:08+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13ZFp3WlN6eWJ5RWpQeDVDZUx0el9pMHlDTVQwVWNFQ3lMMjNBeEM3azlQOE1VbVdGMDJBdm1VZFpLTDBrWGktaG1CYUN5djBDeWFJaEV2bWI3MVd6WkHSAWNBVV95cUxOb3FqWDdvYzBQTUVkSTlVRlBiWGRiTW91LUVFc1FiQ010azE3VERNLTdKLUZUZ0YzNWgxRGUzdnpJMmhvdXA2T0pMVjZMb1NOVG5OSE9JNHVNY1daNjV2SzFMOUE?oc=5",
+      "reason": "標題未出現明確利多或利空關鍵字",
+      "key_point": "觀察訊號；檢查 EPS、毛利率與營益率是否支撐估值",
+      "source_score": 2,
+      "source_tier": "一般來源",
+      "signal_grade": "B",
+      "signal_grade_note": "中可信，可作方向輔助"
     },
     {
       "region": "國內",
@@ -1301,22 +1317,6 @@
       "source_tier": "一般來源",
       "signal_grade": "B",
       "signal_grade_note": "中可信，可作方向輔助"
-    },
-    {
-      "region": "產業",
-      "bias": "中性",
-      "event_type": "產業",
-      "title": "台積電稱霸全球跟政府無關？紐時揭台灣半導體成功秘辛：扶植而不干預",
-      "source": "Yahoo股市",
-      "published": "2026-12-01 08:00",
-      "published_ts": "2026-12-01T08:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMixgNBVV95cUxOVWRwOVkwSEJrWlYxUDRfdUV4OHd3VlZQUmZ1RFpSUG5DcUVkWGZyZGtnUjkzZXFCeXhtX2puOGl0Y19aazB2Z3hGOGhDSzlnR3d2UlRaWjEwdG9UaS1tU0k0RGlEMElKN0lNd1lLWmZDVmdGbWtwN2NZVm5MOW1sckpzOHFqWS1fUDdpVldLUzJCM29HUmNvTlRqT1Y5clRqNmwyZ1YtOXNPWTBNOXIzY0Y4QTVBdmhzYzBEYzBwa25EYk5xM0ZsWHhDZERfMlVRcjJwaHR3UzNfS3g0REQzVVA0SUdEcFpwYlFKb0VqNVhObnVhdmdFZE5IVDZWRDhsZnJMQjdwbmJOOXdiZXZmY3JOWktxMlFaUnFfTEkyWG5LWXBvQ2FGNXZTY19PLUd4ODZNY2lCd05Ya1FkenNrNnlBazRRX280Y3g3T0xjM09uU0FxX1Jrd2YwQnUxaTBzUm5iR25LazUzSngtZVQwZlJ5YUUyOHR2dndLbFVMVXpac2ViNll0eV90WW5Kdk4tNVpkbXdjdDc4N09nMG4tMzlacmdkSFdBb0VicHdTMFUtbTNpb1FXUXJvamNzV2M4aHFCajR3?oc=5",
-      "reason": "標題未出現明確利多或利空關鍵字",
-      "key_point": "觀察訊號；作為背景訊號，需確認是否直接影響公司",
-      "source_score": 3,
-      "source_tier": "主流財經",
-      "signal_grade": "B",
-      "signal_grade_note": "一般可信，需搭配量價確認"
     }
   ],
   "disclosure_rows": [
@@ -1373,13 +1373,47 @@
     },
     {
       "region": "公告/法說",
+      "bias": "利多",
+      "event_type": "財報",
+      "title": "【台積電2330】財報創高後還能買嗎？2027年EPS預測、合理價與大盤三情境推演-3｜LingEr投資者筆記 - 方格子",
+      "source": "vocus.cc",
+      "published": "2026-10-26 07:00",
+      "published_ts": "2026-10-26T07:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iX2V2NS1XRU9pOFEtX0tlSXE5aml3OXBhaWtad2xkYldidFdzdmp4NktwT09YdkVDU2hqWnUzNFgwcE5rMk12YUpqaXBvRjQ1UW96OHNNNThuZnVTSUHSAWNBVV95cUxQWjZmTk9GN0I4OUZMVTk3U3c1TFpTNTRjUU01MmlQVmROVXFxeWxIbF9zT3ZOOHNZdVJiU1hIRGFOVGNuU1l6QU4wYmxrb2t0WXZjS3pVSXlvdEFObFZ4WEtHTzA?oc=5",
+      "reason": "標題含需求、報價、獲利或評等偏正向關鍵字",
+      "key_point": "偏多訊號；檢查 EPS、毛利率與營益率是否支撐估值",
+      "source_score": 2,
+      "source_tier": "一般來源",
+      "signal_grade": "B",
+      "signal_grade_note": "中可信，可作方向輔助",
+      "kind": "公告"
+    },
+    {
+      "region": "公告/法說",
       "bias": "中性",
       "event_type": "法說",
-      "title": "(2330)台積電法說會 2026/10、台積電財報、台積電展望、台積電財報投資亮點｜理柴知道:法說最速報! - 方格子",
+      "title": "(2330)台積電法說會 2026/10、台積電財報、台積電展望、台積電財報投資亮點",
       "source": "vocus.cc",
       "published": "2026-10-15 07:00",
       "published_ts": "2026-10-15T07:00:00+00:00",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuZXQ1NllMZUlTUEp5UXlpRDJxeUR5UTExQUl3cG9DV21YZi1ZQzhNYmhnVnA1VGRULXlpU0FpandfNTRlRC1IdXBCcnhCcXp5NlIzTlc1ajVXcFpMMVHSAWNBVV95cUxPbmhTaEhhS2V5UVNleWIzUTFCZlRPbUVBX3Bza1h1R3daMjVSYVMtRUQ3eW5zeDFINk9yc0ZYZzZobWVwVjl1OG1jTF9YYVhBTmxjWVZEOEk4QjdNX0syLU9Uc0k?oc=5",
+      "reason": "標題未出現明確利多或利空關鍵字",
+      "key_point": "觀察訊號；追蹤管理層展望、訂單與獲利率指引",
+      "source_score": 4,
+      "source_tier": "官方 / 公告",
+      "signal_grade": "A",
+      "signal_grade_note": "高可信，可納入估值/風險判讀",
+      "kind": "法說會"
+    },
+    {
+      "region": "公告/法說",
+      "bias": "中性",
+      "event_type": "法說",
+      "title": "台積電法說會下週登場！高盛、小摩齊看好衝3300點，分析師列三大觀察重點",
+      "source": "加密城市CryptoCity",
+      "published": "2026-10-07 07:00",
+      "published_ts": "2026-10-07T07:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0UFlOQlpvSkl3UUJ5MmlGVlZueXF5TW9od2dybGh3RzhVX0swWmRubmlBWVN6RklleERDeWtWZUZRRTd4aHdmZHhrdUZsUFJNVktYQnVoeUR0NVNCT2QxV2E5Y2otTzlwUXUtX2dyTEV6eklHM3c?oc=5",
       "reason": "標題未出現明確利多或利空關鍵字",
       "key_point": "觀察訊號；追蹤管理層展望、訂單與獲利率指引",
       "source_score": 4,
@@ -1408,7 +1442,7 @@
   ],
   "warrant_top_rows": [],
   "prediction_history_status": "已記錄分週期預測快照，待後續交易日回測校準",
-  "html_report": "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2330_2026-12-31/index.html",
+  "html_report": "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/2330_2027-01-01/index.html",
   "llm_training_status": {
     "ok": true,
     "count": 100,
@@ -1417,7 +1451,7 @@
       "ok": true,
       "path": "/home/runner/work/gpt-line/gpt-line/gpt-line/outputs/technical_training_dashboard.html",
       "summary": {
-        "generated_at": "2026-12-31T18:01:37+00:00",
+        "generated_at": "2027-01-01T18:25:19+00:00",
         "examples": 100,
         "stocks": 1,
         "quality_counts": {
@@ -1438,7 +1472,7 @@
             "unlabeled_quality": 0,
             "top_source": "rolling_ohlcv_backtest",
             "top_tags": "ASIC交換晶片、DRAM / 利基型記憶體",
-            "latest_sample_date": "2026-09-30"
+            "latest_sample_date": "2026-10-01"
           }
         ],
         "tag_counts": {
@@ -1456,7 +1490,7 @@
             "mid_quality": 0,
             "low_quality": 0,
             "unlabeled_quality": 0,
-            "latest_sample_date": "2026-09-30"
+            "latest_sample_date": "2026-10-01"
           },
           {
             "tag": "DRAM / 利基型記憶體",
@@ -1468,13 +1502,13 @@
             "mid_quality": 0,
             "low_quality": 0,
             "unlabeled_quality": 0,
-            "latest_sample_date": "2026-09-30"
+            "latest_sample_date": "2026-10-01"
           }
         ],
         "source_counts": {
           "rolling_ohlcv_backtest": 100
         },
-        "latest_sample_date": "2026-09-30",
+        "latest_sample_date": "2026-10-01",
         "manifest": {
           "generated_at": "",
           "requested_stocks": 0,
@@ -1483,7 +1517,7 @@
         }
       }
     },
-    "content_sha256": "cd6d507d443502022e1d40b03808966f7ff98c2a7e1b727200f3ca5341c8162e",
+    "content_sha256": "9c6d3fa84846485dfd48f74140c911b29c1e0fb4d1afca5f97fb156f0dd28ca3",
     "message": "已輸出 100 筆 LLM 技術訓練樣本"
   }
 }
